@@ -1,0 +1,13 @@
+interface:
+  display_name: 科研组会汇报
+  short_description: 制作科研组会与阶段进展 PPT，区分实验、模型和假设，明确下一轮对照
+  default_prompt: 请用 $ppt-research-meeting 根据所附材料制作可编辑的科研组会 PPT，保留关键曲线、未解问题和下一步验证方案。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

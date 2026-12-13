@@ -1,0 +1,13 @@
+interface:
+  display_name: 个人评优、奖学金与专项答辩
+  short_description: 制作个人评优和奖学金答辩 PPT，用时间、分工与证明材料串联成长经历
+  default_prompt: 请用 $ppt-personal-defense 按评选要求和所附材料制作可编辑的个人答辩 PPT，核清个人分工、团队成果及证明材料。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

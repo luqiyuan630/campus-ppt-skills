@@ -1,0 +1,13 @@
+interface:
+  display_name: 国际学术会议口头报告
+  short_description: 把研究材料整理为英文口头报告 PPT，配置研究路线图、逐页英文备注与转场
+  default_prompt: 请用 $ppt-conference-talk 按会议时长和材料制作可编辑的英文口头报告 PPT，逐页写入英文演讲者备注。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

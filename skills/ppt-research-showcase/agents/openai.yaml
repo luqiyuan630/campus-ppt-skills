@@ -1,0 +1,13 @@
+interface:
+  display_name: 科研成果展示与竞赛答辩
+  short_description: 把科研材料编排为成果讲座、项目路演或竞赛答辩幻灯片，统一图文、证据与动态结论栏
+  default_prompt: 请用 $ppt-research-showcase 根据我提供的研究材料和汇报要求制作可编辑的 PPT，核对关键指标，并准备答辩附录。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
